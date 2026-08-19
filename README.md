@@ -31,8 +31,8 @@ The dataset is only required for training the model. You do **not** need to down
 ---
 
 ## Project Structure
-├── main.py                   # Main Streamlit application file
-├── requirement.txt           # Python dependencies for the project
+├── main.py # Main Streamlit application file
+├── requirement.txt # Python dependencies for the project
 ├── home_page.jpeg            # UI image used in the application (e.g., for the homepage)
 ├── Train_plant_disease.ipynb # Jupyter Notebook for training the CNN model
 ├── Test_plant_disease.ipynb  # Jupyter Notebook for evaluating/testing the trained model
